@@ -5,11 +5,13 @@ permalink: /
 navtitle: Home
 ---
 
-Recently discovered: a recording from Allways Lounge, way back in 2012.
+
 
 <iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/album=439704471/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://thestacksnola.bandcamp.com/album/stacks-live-at-allways-lounge-august-9-2012">Stacks Live at Allways Lounge, August 9, 2012 by The Stacks</a></iframe>
 
-Recorded by erstwhile Stack Marcus B.
+# Recently discovered: a recording from Allways Lounge, way back in 2012.
+
+## Recorded by erstwhile Stack Marcus B.
 
 -----
 

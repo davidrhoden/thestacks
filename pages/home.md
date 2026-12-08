@@ -11,7 +11,7 @@ navtitle: Home
 
 # Recently discovered: a recording from Allways Lounge, way back in 2012.
 
-## Recorded by erstwhile Stack Marcus B.
+## Ten songs, recorded by erstwhile Stack Marcus B.
 
 -----
 

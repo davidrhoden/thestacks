@@ -85,6 +85,7 @@ const slugify = require("slugify");
   eleventyConfig.addPassthroughCopy("static/img");
   eleventyConfig.addPassthroughCopy("static/video");
   eleventyConfig.addPassthroughCopy("admin");
+  eleventyConfig.addPassthroughCopy({ "static/img/favicon.ico": "favicon.ico" });
   eleventyConfig.addPassthroughCopy("_includes/assets/");
   eleventyConfig.addWatchTarget("_includes/assets/");
 

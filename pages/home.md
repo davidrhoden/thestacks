@@ -5,9 +5,9 @@ permalink: /
 navtitle: Home
 ---
 
-![Flyer for Stacks at Checkpoint Charlie Friday, May 30, 2025](/static/img/flyers/Stacks-HTB-checkpoints-may-30-2025.jpg)
+I found this old Stacks tape recorded at the Allways Lounge with help from (erstwhile Stack) Marcus Bronson.
 
-# Stacks and Happy Talk at Checkpoint Charlie Friday, May 30, 2025! Happy Talk at 9, Stacks at 10.
+<iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/album=439704471/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://thestacksnola.bandcamp.com/album/stacks-live-at-allways-lounge-august-9-2012">Stacks Live at Allways Lounge, August 9, 2012 by The Stacks</a></iframe>
 
 -----
 

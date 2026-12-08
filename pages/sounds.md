@@ -50,7 +50,7 @@ I love this song and I always want to give credit to Kelly Vaughn Kaufmann, my o
 
 <iframe style="border: 0; width: 100%; height: 142px;" src="https://bandcamp.com/EmbeddedPlayer/track=133377225/size=large/bgcol=ffffff/linkcol=18abc0/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://thestacksnola.bandcamp.com/track/spell-it-out-for-you">Spell It Out (For You) by The Stacks</a></iframe>
 
-Probably our first recording released to the public? This was on a Tulane College Radio WTUL CD they gave to fund drive donors. i'm told by Dr. Cliff that the compression on the recording is pretty extreme.
+Probably our first recording released to the public? This was on a Tulane College Radio WTUL CD they gave to fund-drive donors. I'm told by Dr. Cliff that the compression on the recording is pretty extreme.
 
 -----
 
